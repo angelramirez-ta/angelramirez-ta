@@ -1,0 +1,7 @@
+req_id,role,open_age_calendar_days,current_stage,stage_age_business_days,stage_target_business_days,owner
+T-101,Senior Data Engineer,41,Interview feedback,7,2,Hiring manager
+T-102,Cloud Security Engineer,33,Sourcing,9,5,Recruiter
+T-103,QA Automation Engineer,24,Interview scheduling,5,3,Recruiting coordinator
+T-104,Backend Engineer,22,Interview feedback,1,2,Hiring manager
+T-105,Business Analyst,18,Sourcing,3,5,Recruiter
+T-106,Engineering Manager,12,Offer approval,2,3,Hiring manager
