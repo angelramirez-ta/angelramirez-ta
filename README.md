@@ -8,6 +8,10 @@ I help teams hire for software engineering, data, and AI roles. I have 8+ years 
 
 [**AI-Assisted Screening Kit**](ai-assisted-screening-kit.md): a fictional technical hiring brief, three résumé excerpts, and a worked example of how a recruiter verifies and corrects an AI-generated scorecard.
 
+[**AI Talent Mapping Case Study**](ai-talent-mapping-case-study.md): how I helped recalibrate an AI engineering director search when the initial talent pool was narrow.
+
+[**Recruiting Operations Dashboard**](recruiting-operations-dashboard.md): a weekly hiring review using fictional data, with stage targets and decisions for the recruiting team.
+
 ## Selected work
 
 - **Technical recruiting and market mapping:** At Solera Holdings, I mapped talent markets for an AI engineering director search that required experience with large language models and retrieval-augmented generation. I used the findings to help the hiring team decide where to search and which requirements could be flexible.
