@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ángel de Jesús Ramírez Cruz
 
-<!--
-**angelramirez-ta/angelramirez-ta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior IT Talent Acquisition Specialist · Mexico City, Mexico**
 
-Here are some ideas to get you started:
+I help teams hire for software engineering, data, and AI roles. I have 8+ years of recruiting experience, including about five years focused on technology. My work spans talent mapping, hiring-manager intake, structured interviews, and offer management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **Technical recruiting and market mapping:** At Solera Holdings, I mapped talent markets for an AI engineering director search that required experience with large language models and retrieval-augmented generation. I used the findings to help the hiring team decide where to search and which requirements could be flexible.
+- **Recruiting team leadership:** At Bankaool, I led two IT recruiters and tracked pipeline health and time to hire. At Libertad, I coordinated a network of 15 recruiters. At AutoZone, I led two recruiters and two analysts across seven markets.
+- **AI-assisted recruiting:** I use tools such as Microsoft Copilot Studio and Google Gemini to summarize job requirements and compare résumé evidence with role-specific scorecards. Recruiters verify the evidence and make the decisions.
+
+## Areas of focus
+
+Technical and executive sourcing · Structured interviews and scorecards · Recruiting analytics · Candidate experience · Workday Recruiting, Taleo, Buk, and LinkedIn Recruiter
